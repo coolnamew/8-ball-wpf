@@ -5,8 +5,49 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:_8_ball_wpf"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Magic 8 Ball" 
+        Height="457" 
+        Width="448" 
+        MaxWidth="448" 
+        MaxHeight="457" 
+        MinHeight="457" 
+        MinWidth="448"
+    >
     <Grid>
-
+        <Image 
+            HorizontalAlignment="Left" 
+            VerticalAlignment="Top" 
+            Source="/Magic_eight_ball.png"
+        />
+        <Button 
+            Width="123" 
+            Height="50" 
+            HorizontalAlignment="Center" 
+            VerticalAlignment="Top" 
+            Content="Press to Roll" 
+            Margin="0,362,0,0" RenderTransformOrigin="0.225,-0.464" Background="#00DDDDDD" BorderBrush="#00707070" Foreground="White" FontSize="20">
+        </Button>
+        <Label 
+            Content="Roll to see text" 
+            HorizontalAlignment="Center" 
+            Margin="0,180,0,0" 
+            VerticalAlignment="Top" 
+            Foreground="White" 
+            RenderTransformOrigin="0.276,0.155" 
+            Height="65" 
+            HorizontalContentAlignment="Center" 
+            VerticalContentAlignment="Center" 
+            Width="90"
+        >
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="0"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="0"/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
     </Grid>
 </Window>
+ 

@@ -9,4 +9,12 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="Magic_eight_ball.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Magic_eight_ball.png" />
+  </ItemGroup>
+
 </Project>

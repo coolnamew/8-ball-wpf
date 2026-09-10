@@ -20,6 +20,7 @@
             Source="/Magic_eight_ball.png"
         />
         <Button 
+            Command="{Binding Path=RollCommand}"
             Width="123" 
             Height="50" 
             HorizontalAlignment="Center" 
@@ -28,7 +29,8 @@
             Margin="0,362,0,0" RenderTransformOrigin="0.225,-0.464" Background="#00DDDDDD" BorderBrush="#00707070" Foreground="White" FontSize="20">
         </Button>
         <Label 
-            Content="Roll to see text" 
+            Content="{Binding Path=CurentPhrase,
+                UpdateSourceTrigger=PropertyChanged}" 
             HorizontalAlignment="Center" 
             Margin="0,180,0,0" 
             VerticalAlignment="Top" 

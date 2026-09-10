@@ -1,6 +1,4 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
-
-using System.Windows;
+﻿using System.Windows;
 
 namespace _8_ball_wpf
 {

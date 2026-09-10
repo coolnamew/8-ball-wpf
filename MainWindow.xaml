@@ -28,28 +28,17 @@
             Content="Press to Roll" 
             Margin="0,362,0,0" RenderTransformOrigin="0.225,-0.464" Background="#00DDDDDD" BorderBrush="#00707070" Foreground="White" FontSize="20">
         </Button>
-        <Label 
-            Content="{Binding Path=CurentPhrase,
+        <TextBlock
+            TextWrapping="WrapWithOverflow" 
+            Text="{Binding Path=CurentPhrase,
                 UpdateSourceTrigger=PropertyChanged}" 
             HorizontalAlignment="Center" 
-            Margin="0,180,0,0" 
-            VerticalAlignment="Top" 
+            VerticalAlignment="Center" 
             Foreground="White" 
             RenderTransformOrigin="0.276,0.155" 
             Height="65" 
-            HorizontalContentAlignment="Center" 
-            VerticalContentAlignment="Center" 
-            Width="90"
-        >
-            <Label.RenderTransform>
-                <TransformGroup>
-                    <ScaleTransform/>
-                    <SkewTransform AngleX="0"/>
-                    <RotateTransform/>
-                    <TranslateTransform X="0"/>
-                </TransformGroup>
-            </Label.RenderTransform>
-        </Label>
+            Width="90">
+        </TextBlock>
     </Grid>
 </Window>
  
